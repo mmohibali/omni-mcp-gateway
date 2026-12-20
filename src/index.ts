@@ -14,3 +14,18 @@ export {
   normalizeGeminiStream,
   normalizeProviderStream,
 } from "./providers/normalizers.js";
+
+export {
+  scanToolOutput,
+  type FindingSeverity,
+  type InjectionFinding,
+  type ScanResult,
+} from "./security/injectionGuard.js";
+
+export {
+  INJECTION_EVAL_DATASET,
+  evaluateInjectionGuard,
+  type EvalLabel,
+  type EvalCase,
+  type EvalMetrics,
+} from "./security/evalDataset.js";
