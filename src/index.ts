@@ -29,3 +29,10 @@ export {
   type EvalCase,
   type EvalMetrics,
 } from "./security/evalDataset.js";
+
+export { buildMcpServer } from "./mcp/server.js";
+export {
+  createGatewayHttpServer,
+  isAllowedLocalHost,
+  isAllowedLocalOrigin,
+} from "./mcp/http.js";
