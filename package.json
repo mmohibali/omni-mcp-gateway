@@ -1,0 +1,40 @@
+{
+  "name": "omni-mcp-gateway",
+  "version": "1.0.0",
+  "description": "TypeScript MCP v2 server, multi-provider streaming tool-call normalizer (OpenAI, Anthropic, Gemini), and prompt-injection eval harness.",
+  "type": "module",
+  "bin": {
+    "omni-mcp-gateway": "./dist/mcp/stdio.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "dev:stdio": "tsx src/mcp/stdio.ts",
+    "dev:http": "tsx src/mcp/http.ts",
+    "demo": "tsx src/demo/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "typescript",
+    "streaming",
+    "tool-calling",
+    "prompt-injection"
+  ],
+  "author": "Muhammad Mohib Ali",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.1.3",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
